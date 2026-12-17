@@ -56,7 +56,7 @@ A game top-up e-commerce web application that I independently developed from the
 
 - **Email:** [mullyadii.1707@gmail.com](mailto:mullyadii.1707@gmail.com)
 - **LinkedIn:** [linkedin.com/in/mulyadi413091275](https://www.linkedin.com/in/mulyadi413091275)
-- **GitHub:** [github.com/mull-17](https://github.com/mull-17)
+- **GitHub:** [github.com/ordo666](https://github.com/ordo666)
 
 ---
 
